@@ -4,7 +4,10 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { Process } from "@/components/Process";
+import { Product } from "@/components/Product";
+import { ScrollEffects } from "@/components/ScrollEffects";
 import { Services } from "@/components/Services";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 export default function Home() {
   return (
@@ -13,11 +16,14 @@ export default function Home() {
       <main>
         <Hero />
         <Services />
+        <Product />
         <Process />
         <About />
         <Contact />
       </main>
       <Footer />
+      <WhatsAppButton />
+      <ScrollEffects />
     </>
   );
 }

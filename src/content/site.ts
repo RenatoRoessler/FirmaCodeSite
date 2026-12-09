@@ -5,13 +5,18 @@ export const company = {
   title: "FirmaCode — Software que vira produto",
   description:
     "FirmaCode: produtos digitais próprios por assinatura, desenvolvimento sob medida e consultoria em TI.",
-  email: "contato@firmacode.com.br",
+  url: "https://firmacode.com.br",
+  // Provisório: volte para contato@firmacode.com.br quando o domínio receber e-mails.
+  email: "contato@murel.com.br",
+  // Número com país e DDD, só dígitos (ex.: "5551999999999"). Vazio esconde o botão.
+  whatsapp: "",
   cnpj: "70.380.940/0001-39",
   locations: "Porto Alegre - Rio Grande do Sul",
 };
 
 export const navigation = [
   { label: "Serviços", href: "#servicos" },
+  { label: "Produto", href: "#produto" },
   { label: "Como trabalhamos", href: "#como" },
   { label: "Quem somos", href: "#time" },
 ];
@@ -80,6 +85,26 @@ export const strengths = [
     description: "Arquitetura multi-cliente, dados separados e servidores no Brasil.",
   },
 ] as const;
+
+export const product = {
+  name: "Murel",
+  url: "https://murel.com.br",
+  tagline: "Gestão para estacionamentos, valets e lava-rápidos",
+  description:
+    "Ticket 100% digital com QR Code: sem impressora e sem pedir e-mail ou telefone do cliente.",
+  features: [
+    "Ticket com QR Code",
+    "Controle do pátio e do caixa",
+    "Avulso, mensalista e conveniado",
+    "Fila de serviços do lava-rápido",
+  ],
+  demo: [
+    { plate: "ABC1D23", detail: "Avulso", status: "No pátio", highlight: true },
+    { plate: "FGH4J56", detail: "Mensalista", status: "No pátio", highlight: true },
+    { plate: "KLM7N89", detail: "Conveniado", status: "No pátio", highlight: true },
+    { plate: "PQR0S12", detail: "Lava-rápido", status: "Na fila", highlight: false },
+  ],
+};
 
 export const subjects = [
   "Produtos por assinatura",

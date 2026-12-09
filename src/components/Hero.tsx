@@ -15,11 +15,16 @@ const snippet = `<span class="c">// firmacode.cs</span>
   }
 }`;
 
+// Cada linha vira um bloco com sua posição, para o CSS "digitar" uma de cada vez.
+const typedSnippet = [...snippet.split("\n"), '<span class="s">✓ build concluído</span><span class="cursor"></span>']
+  .map((line, index) => `<span class="line" style="--i:${index}">${line || " "}</span>`)
+  .join("");
+
 export function Hero() {
   return (
     <section className="hero">
       <div className="wrap hero-grid">
-        <div>
+        <div className="hero-text">
           <span className="eyebrow">✦ Software house brasileira</span>
           <h1>
             Software que{" "}
@@ -65,7 +70,7 @@ export function Hero() {
             <span />
             <span />
           </div>
-          <pre dangerouslySetInnerHTML={{ __html: snippet }} />
+          <pre dangerouslySetInnerHTML={{ __html: typedSnippet }} />
         </div>
       </div>
     </section>

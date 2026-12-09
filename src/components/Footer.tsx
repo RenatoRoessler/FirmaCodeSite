@@ -1,4 +1,5 @@
 import { cacheLife } from "next/cache";
+import Link from "next/link";
 import { company } from "@/content/site";
 
 // Com Cache Components, ler a data atual no servidor exige cache explícito.
@@ -24,6 +25,7 @@ export async function Footer() {
         <span>
           © {year} {company.name}. Todos os direitos reservados.
         </span>
+        <Link href="/privacidade">Política de privacidade</Link>
       </div>
     </footer>
   );

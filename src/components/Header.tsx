@@ -1,11 +1,32 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { navigation } from "@/content/site";
 import { Logo } from "./Logo";
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState("");
+
+  // Destaca no menu a seção que está no meio da tela.
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const href = `#${entry.target.id}`;
+          if (entry.isIntersecting) setActive(href);
+          else setActive((current) => (current === href ? "" : current));
+        }
+      },
+      { rootMargin: "-45% 0px -50% 0px" },
+    );
+
+    for (const item of navigation) {
+      const section = document.querySelector(item.href);
+      if (section) observer.observe(section);
+    }
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <header>
@@ -16,7 +37,11 @@ export function Header() {
         <ul id="menu" className={open ? "open" : undefined}>
           {navigation.map((item) => (
             <li key={item.href}>
-              <a href={item.href} onClick={() => setOpen(false)}>
+              <a
+                href={item.href}
+                aria-current={active === item.href ? "true" : undefined}
+                onClick={() => setOpen(false)}
+              >
                 {item.label}
               </a>
             </li>
