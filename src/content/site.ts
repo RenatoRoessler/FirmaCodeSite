@@ -9,7 +9,7 @@ export const company = {
   // Provisório: volte para contato@firmacode.com.br quando o domínio receber e-mails.
   email: "contato@murel.com.br",
   // Número com país e DDD, só dígitos (ex.: "5551999999999"). Vazio esconde o botão.
-  whatsapp: "",
+  whatsapp: "5519992215384",
   cnpj: "70.380.940/0001-39",
   locations: "Porto Alegre - Rio Grande do Sul",
 };
