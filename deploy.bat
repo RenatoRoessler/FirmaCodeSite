@@ -23,7 +23,7 @@ if errorlevel 1 goto erro
 rem O .env.production so e criado na primeira vez: no servidor ele guarda SMTP_USER e SMTP_PASSWORD,
 rem que o deploy nao envia nem apaga.
 echo [3/4] Instalando dependencias e gerando o build de producao (leva alguns minutos)...
-ssh %SSH_OPCOES% %SERVIDOR% "set -e; mkdir -p %DESTINO% && rm -rf %DESTINO%/src && tar -xzf /tmp/firmacode-site-deploy.tgz -C %DESTINO% && rm /tmp/firmacode-site-deploy.tgz && cd %DESTINO% && ([ -f .env.production ] || printf 'SMTP_USER=\nSMTP_PASSWORD=\nSMTP_HOST=smtppro.zoho.com\nSMTP_PORT=465\nCONTATO_DESTINO=contato@firmacode.com.br\n' > .env.production) && chmod 600 .env.production && npm ci && npm run build"
+ssh %SSH_OPCOES% %SERVIDOR% "set -e; mkdir -p %DESTINO% && rm -rf %DESTINO%/src && tar -xzf /tmp/firmacode-site-deploy.tgz -C %DESTINO% && rm /tmp/firmacode-site-deploy.tgz && cd %DESTINO% && ([ -f .env.production ] || printf 'SMTP_USER=contato@firmacode.com.br\nSMTP_PASSWORD=\nSMTP_HOST=smtppro.zoho.com\nSMTP_PORT=465\nCONTATO_DESTINO=contato@firmacode.com.br\n' > .env.production) && chmod 600 .env.production && npm ci && npm run build"
 if errorlevel 1 goto erro
 
 echo [4/4] Reiniciando o app...

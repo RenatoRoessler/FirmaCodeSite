@@ -6,8 +6,7 @@ export const company = {
   description:
     "FirmaCode: produtos digitais próprios por assinatura, desenvolvimento sob medida e consultoria em TI.",
   url: "https://firmacode.com.br",
-  // Provisório: volte para contato@firmacode.com.br quando o domínio receber e-mails.
-  email: "contato@murel.com.br",
+  email: "contato@firmacode.com.br",
   // Número com país e DDD, só dígitos (ex.: "5551999999999"). Vazio esconde o botão.
   whatsapp: "5519992215384",
   cnpj: "70.380.940/0001-39",
