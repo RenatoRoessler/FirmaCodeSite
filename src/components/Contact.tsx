@@ -1,5 +1,4 @@
 import { company } from "@/content/site";
-import { ContactForm } from "./ContactForm";
 
 export function Contact() {
   return (
@@ -12,7 +11,9 @@ export function Contact() {
             <p>Conte o que você precisa. Respondemos em até 1 dia útil.</p>
             <p className="mono email">{company.email}</p>
           </div>
-          <ContactForm />
+          <a className="btn btn-lime" href={`mailto:${company.email}`}>
+            Enviar e-mail
+          </a>
         </div>
       </div>
     </section>

@@ -27,9 +27,8 @@ export default function PrivacyPage() {
 
         <h2>Quais dados coletamos</h2>
         <p>
-          Os que você preenche no formulário de contato: nome, e-mail, assunto e mensagem. Para
-          evitar abusos, o endereço IP também é usado temporariamente para limitar a quantidade de
-          envios, e o servidor pode registrá-lo em seus logs de acesso.
+          O site não possui formulário. Se você nos escrever por e-mail ou WhatsApp, recebemos os dados
+          que você mesmo informar. O servidor pode registrar o endereço IP em seus logs de acesso.
         </p>
 
         <h2>Para que usamos</h2>
@@ -37,8 +36,8 @@ export default function PrivacyPage() {
 
         <h2>Com quem compartilhamos</h2>
         <p>
-          A mensagem é entregue por um provedor de e-mail e o site fica em um provedor de
-          hospedagem, que processam os dados apenas para prestar esses serviços.
+          O site fica em um provedor de hospedagem, que processa os dados apenas para prestar
+          esse serviço.
         </p>
 
         <h2>Por quanto tempo guardamos</h2>
