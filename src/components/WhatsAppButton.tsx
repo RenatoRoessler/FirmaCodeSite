@@ -1,14 +1,12 @@
-import { company } from "@/content/site";
+import { company, whatsappUrl } from "@/content/site";
 
 // Só aparece quando company.whatsapp estiver preenchido em src/content/site.ts.
 export function WhatsAppButton() {
   if (!company.whatsapp) return null;
 
-  const message = encodeURIComponent("Olá! Vim pelo site da FirmaCode.");
-
   return (
     <a
-      href={`https://wa.me/${company.whatsapp}?text=${message}`}
+      href={whatsappUrl}
       className="whatsapp"
       target="_blank"
       rel="noopener noreferrer"

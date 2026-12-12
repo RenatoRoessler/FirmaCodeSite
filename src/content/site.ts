@@ -13,6 +13,10 @@ export const company = {
   locations: "Porto Alegre - Rio Grande do Sul",
 };
 
+export const whatsappUrl = `https://wa.me/${company.whatsapp}?text=${encodeURIComponent(
+  "Olá! Vim pelo site da FirmaCode.",
+)}`;
+
 export const navigation = [
   { label: "Serviços", href: "#servicos" },
   { label: "Produto", href: "#produto" },

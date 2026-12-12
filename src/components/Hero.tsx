@@ -1,4 +1,4 @@
-import { heroStats } from "@/content/site";
+import { heroStats, whatsappUrl } from "@/content/site";
 
 // Trecho decorativo em C#. É HTML fixo, sem nenhum dado externo.
 const snippet = `<span class="c">// firmacode.cs</span>
@@ -50,7 +50,7 @@ export function Hero() {
             <a href="#servicos" className="btn btn-primary">
               Conheça nossos serviços →
             </a>
-            <a href="#contato" className="btn btn-ghost">
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
               Tenho um projeto
             </a>
           </div>

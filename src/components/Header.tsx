@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { navigation } from "@/content/site";
+import { navigation, whatsappUrl } from "@/content/site";
 import { Logo } from "./Logo";
 
 export function Header() {
@@ -49,13 +49,13 @@ export function Header() {
           {/* O botão do topo some no celular, então o contato entra no menu. */}
           {open && (
             <li>
-              <a href="#contato" onClick={() => setOpen(false)}>
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>
                 Fale com a gente
               </a>
             </li>
           )}
         </ul>
-        <a href="#contato" className="btn btn-primary">
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
           Fale com a gente
         </a>
         <button
